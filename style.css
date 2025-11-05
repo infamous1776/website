@@ -1,0 +1,56 @@
+#main-header {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	font-size: 2.5em;
+	text-align: center;
+	color: #2c3e50;
+	margin-top: 50px;
+	text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.reference {
+	font-size: 0.85em;
+	color: #666;
+	text-align: center;
+	margin-top: 60px;
+	font-style: italic;
+	background-color: #f2f2f2;
+	padding: 10px;
+	border-radius: 5px;
+}
+
+.footnote {
+	font-size: 0.85em;
+	color: #666;
+	text-align: center;
+	margin-top: 60px;
+	font-style: italic;
+}
+
+.important {
+	background-color: #ffeaa7;
+	border-left: 4px solid #fdcb6e;
+	padding: 10px 15px;
+	margin: 20px 0;
+	font-weight: bold;
+	color: #2d3436;
+}
+
+.romance {
+	background-color: #fe1f80;
+	border-left: 4px solid #c90076;
+	padding: 10px 15px;
+	margin: 20px 0;
+	font-weight: bold;
+	font-style: italic;
+	color: #2d3436;
+}
+
+.hatred {
+	background-color: red;
+	border-left: 4px solid darkred;
+	padding: 10px 15px;
+	margin: 20px 0;
+	font-weight: 900;
+	font-style: italic;
+	color: white;
+}
